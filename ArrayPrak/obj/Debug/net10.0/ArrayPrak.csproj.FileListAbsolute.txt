@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\ArrayPrak\ArrayPrak\bin\Debug\net10.0\ArrayPrak.exe
+C:\Users\User\source\repos\ArrayPrak\ArrayPrak\bin\Debug\net10.0\ArrayPrak.deps.json
+C:\Users\User\source\repos\ArrayPrak\ArrayPrak\bin\Debug\net10.0\ArrayPrak.runtimeconfig.json
+C:\Users\User\source\repos\ArrayPrak\ArrayPrak\bin\Debug\net10.0\ArrayPrak.dll
+C:\Users\User\source\repos\ArrayPrak\ArrayPrak\bin\Debug\net10.0\ArrayPrak.pdb
+C:\Users\User\source\repos\ArrayPrak\ArrayPrak\obj\Debug\net10.0\ArrayPrak.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\ArrayPrak\ArrayPrak\obj\Debug\net10.0\ArrayPrak.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\ArrayPrak\ArrayPrak\obj\Debug\net10.0\ArrayPrak.AssemblyInfo.cs
+C:\Users\User\source\repos\ArrayPrak\ArrayPrak\obj\Debug\net10.0\ArrayPrak.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ArrayPrak\ArrayPrak\obj\Debug\net10.0\ArrayPrak.dll
+C:\Users\User\source\repos\ArrayPrak\ArrayPrak\obj\Debug\net10.0\refint\ArrayPrak.dll
+C:\Users\User\source\repos\ArrayPrak\ArrayPrak\obj\Debug\net10.0\ArrayPrak.pdb
+C:\Users\User\source\repos\ArrayPrak\ArrayPrak\obj\Debug\net10.0\ArrayPrak.genruntimeconfig.cache
+C:\Users\User\source\repos\ArrayPrak\ArrayPrak\obj\Debug\net10.0\ref\ArrayPrak.dll
